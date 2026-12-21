@@ -28,8 +28,8 @@ A command-line Python web scraper that extracts key information from any website
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/Rakshita-0206/SEIR_Projects.git
-cd SEIR_Projects
+git clone https://github.com/Rakshita-0206/web-scraper-cli.git
+cd web-scraper-cli
 ```
 
 **2. Install dependencies**
@@ -72,9 +72,4 @@ https://www.iana.org/domains/reserved
 
 **Rakshita K Biradar**
 B.Tech Computer Science, Sitare University, Lucknow
-📧 su-24110@sitare.org | [GitHub](https://github.com/Rakshita-0206) | [LinkedIn](www.linkedin.com/in/rakshita-k-biradar-a218ab324)
-
----
-
-## 📄 License
-This project is open source and available under the [MIT License](LICENSE).
+📧 su-24110@sitare.org | [GitHub](https://github.com/Rakshita-0206) | [LinkedIn](https://www.linkedin.com/in/rakshita-k-biradar-a218ab324)
